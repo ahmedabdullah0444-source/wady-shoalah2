@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مؤسسة شعلة الوادي | الرئيسية </title>
+    <!-- استدعاء الخطوط -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- ملف الستايل المدمج -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- الهيدر -->
+    <header class="header">
+        <div class="container header-inner">
+            <a href="#" class="logo">
+                <!-- يمكنك تغيير الصورة هنا -->
+                <img src="images/logo.PNG" alt="شعار المؤسسة" class="logo-img">
+                <div class="logo-text">
+                    <span class="logo-main">مؤسسة شعلة الوادي</span>
+                    <span class="logo-sub">لتجــــاة الحديــد والخدمـــات</span>
+                </div>
+            </a>
+            <nav class="navbar">
+                <a href="#home" class="nav-link active">الرئيسية</a>
+                <a href="#about" class="nav-link">عن المؤسسة</a>
+                <a href="#services" class="nav-link">خدماتنا</a>
+                <a href="#contact" class="nav-link">تواصل معنا</a>
+                <a href="dashboard.html" class="nav-link" style="color: var(--accent);">إدارة الموقع</a>
+                <a href="CRUDS/crud.html" class="nav-link" style="color: var(--accent);">مشروع جافا سكربت</a>
+            </nav>
+            <div class="menu-toggle" id="menu-btn">☰</div>
+        </div>
+    </header>
+
+    <!-- قسم الهيرو (الرئيسية) -->
+    <section class="home" id="home">
+        <div class="container home-inner">
+            <div class="home-content">
+                <h1>نبني مستقبلك برؤية حديثة وخبرة عريقة</h1>
+                <p>نحن في مؤسسة شعلة الوادي نسعى لتقديم أفضل انواع الحديد الصناعي والخدمات المتعلقة بالحديد ومواد البناء، من خلال خبرات سابقة والتزام تام بالجودة.</p>
+                <div class="home-actions">
+                    <a href="#services" class="btn">تصفح خدماتنا</a>
+                    <a href="#contact" class="btn btn-outline">طلب استشارة</a>
+                </div>
+            </div>
+            <div class="home-hero-card">
+                <img src="images/logo.PNG" alt="صورة تعبيرية" class="home-logo">
+            </div>
+        </div>
+    </section>
+
+    <!-- من نحن -->
+    <section class="about" id="about">
+        <div class="container section-inner">
+            <div class="section-title">
+                <span>من نحن</span>
+                <h2>الريادة في تقديم الخدمات</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>تأسست مؤسسة شعلة الوادي لتكون علامة فارقة في السوق، حيث نجمع بين الخبرة العملية والابتكار الصناعي. رؤيتنا هي أن نكون الشريك الأول لعملائنا في تحقيق أهدافهم.</p>
+                    <div class="about-boxes">
+                        <div class="stat-box">
+                            <span class="stat-number">+50</span>
+                            <span class="stat-label">مشروع ناجح</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">رضا العملاء</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الخدمات (ديناميكي) -->
+    <section id="services">
+        <div class="container section-inner">
+            <div class="section-title">
+                <span>ماذا نقدم</span>
+                <h2>خدماتنا ومنتجاتنا</h2>
+                <p class="section-subtitle">تصفح قائمة خدماتنا المحدثة</p>
+            </div>
+            
+            <!-- هنا سيتم حقن البطاقات بواسطة الجافاسكربت -->
+            <div id="services-container" class="cards-grid">
+                <!-- جاري التحميل... -->
+            </div>
+        </div>
+    </section>
+
+    <!-- تواصل معنا -->
+    <section class="contact" id="contact">
+        <div class="container section-inner">
+            <div class="section-title">
+                <span>اتصل بناعبر الارقام التالية</span>
+                <h2>ابدأ مشروعك معنا اليوم</h2>
+            </div>
+            <form class="contact-form" style="max-width: 600px; margin: 0 auto;">
+                <div class="form-group">
+                    <label>الاسم الكامل</label>
+                    <input type="text" placeholder="أدخل اسمك" required>
+                </div>
+                <div class="form-group">
+                    <label>رقم الهاتف</label>
+                    <input type="tel" placeholder="أدخل رقم جوالك" required>
+                </div>
+                <div class="form-group">
+                    <label>الرسالة / الاستفسار</label>
+                    <textarea rows="4" placeholder="كيف يمكننا مساعدتك؟"></textarea>
+                </div>
+                <button type="submit" class="btn full-width">إرسال</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>&copy; 2025 مؤسسة شعلة الوادي. جميع الحقوق محفوظة.</p>
+           
+
+    <script src="script.js"></script>
+</body>
+</html>

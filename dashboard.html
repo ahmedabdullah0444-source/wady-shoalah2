@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة الإدارة - مؤسسة شعلة الوادي</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <div class="logo">
+                <span class="logo-main">لوحة التحكم</span>
+            </div>
+            <nav class="navbar">
+                <a href="index.html" class="nav-link">معاينة الموقع</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- قسم تسجيل الدخول -->
+    <section id="login-section" class="login-section">
+        <div class="container" style="max-width: 400px;">
+            <div class="section-title">
+                <h2>تسجيل الدخول</h2>
+            </div>
+            <form id="admin-login-form" class="contact-form">
+                <div class="form-group">
+                    <label>اسم المستخدم</label>
+                    <input type="text" id="username" placeholder="admin" required>
+                </div>
+                <div class="form-group">
+                    <label>كلمة المرور</label>
+                    <input type="password" id="password" placeholder="admin123" required>
+                </div>
+                <button type="submit" class="btn full-width">دخول</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- لوحة التحكم (مخفية حتى تسجيل الدخول) -->
+    <section id="dashboard-section" style="padding-top: 100px; display: none;">
+        <div class="container">
+            <div class="dashboard-header">
+                <h2>إدارة الخدمات والمنتجات</h2>
+                <div>
+                    <button class="btn" onclick="openModal()">+ إضافة جديد</button>
+                    <button class="btn btn-danger" onclick="logout()">خروج</button>
+                </div>
+            </div>
+
+            <div class="admin-table-wrapper">
+                <table class="items-table">
+                    <thead>
+                        <tr>
+                            <th>الصورة</th>
+                            <th>العنوان</th>
+                            <th>السعر/التفاصيل</th>
+                            <th>الوصف</th>
+                            <th>إجراءات</th>
+                        </tr>
+                    </thead>
+                    <tbody id="admin-items-list">
+                        <!-- سيتم التعبئة بالجافاسكربت -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- نافذة منبثقة للإضافة/التعديل -->
+    <div id="item-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <h3 id="modal-title" style="margin-bottom: 1.5rem; color: var(--accent);">إضافة خدمة</h3>
+            
+            <form id="item-form">
+                <input type="hidden" id="item-index">
+                
+                <div class="form-group">
+                    <label>عنوان الخدمة / المنتج</label>
+                    <input type="text" id="item-title" required>
+                </div>
+
+                <div class="form-group">
+                    <label>السعر أو ملاحظة قصيرة</label>
+                    <input type="text" id="item-price" placeholder="مثلاً: 500 ريال أو 'حسب الاتفاق'" required>
+                </div>
+
+                <div class="form-group">
+                    <label>الوصف التفصيلي</label>
+                    <textarea id="item-desc" rows="3" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>رابط الصورة</label>
+                    <input type="text" id="item-image" placeholder="https://..." value="https://placehold.co/600x400">
+                    <small style="color: var(--muted); display: block; margin-top: 5px;">يمكنك وضع رابط أي صورة خارجية هنا</small>
+                </div>
+
+                <button type="submit" class="btn full-width">حفظ البيانات</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
